@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(for dir in /Users/tereska/Documents/git/glittercowboy/plugin-freedom-system-aax/plugins/*/)",
+      "Bash(do if [ -f \"$dir/CMakeLists.txt\" ])",
+      "Bash(fi)",
+      "Bash(done)"
+    ]
+  }
+}
